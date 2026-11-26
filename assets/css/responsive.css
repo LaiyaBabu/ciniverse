@@ -1,0 +1,100 @@
+/* ==========================================================================
+   CINEVERSE – Responsive Breakpoints (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+/* Laptop (<= 1180px) */
+@media (max-width: 1180px) {
+  .nav-search {
+    width: 170px;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .filter-toolbar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablet (<= 960px) */
+@media (max-width: 960px) {
+  .nav-links,
+  .nav-tools .desktop-only {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .featured-review-card,
+  .split-layout,
+  .split-equal,
+  .movie-detail-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-detail-poster {
+    max-width: 260px;
+  }
+
+  .movie-grid,
+  .movie-grid-3,
+  .reviews-grid,
+  .collections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-collage {
+    max-width: 540px;
+    margin-inline: auto;
+    width: 100%;
+  }
+}
+
+/* Mobile (<= 640px) */
+@media (max-width: 640px) {
+  .nav-search {
+    display: none;
+  }
+
+  .hero-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .hero-collage {
+    grid-template-rows: repeat(9, 32px);
+  }
+
+  .movie-grid,
+  .movie-grid-3,
+  .reviews-grid,
+  .collections-grid,
+  .filter-toolbar,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rating-scale {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .featured-review-media {
+    min-height: 240px;
+  }
+
+  .section-head {
+    align-items: flex-start;
+  }
+
+  .btn {
+    padding: 0.78rem 1.25rem;
+  }
+}

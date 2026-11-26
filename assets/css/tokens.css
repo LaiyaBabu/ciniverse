@@ -1,0 +1,60 @@
+/* ==========================================================================
+   CINEVERSE – Design Tokens & Editorial Cinema System
+   Tagline: "Every film leaves a different impression."
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette (strictly per specification) */
+  --bg: #F7F5FF;
+  --bg-elevated: #EFEBFD;
+  --primary: #29234D;
+  --primary-deep: #1D1838;
+  --primary-soft: #3D356E;
+  --accent: #FF6B6B;
+  --accent-hover: #F25555;
+  --accent-soft: rgba(255, 107, 107, 0.14);
+  --secondary-accent: #D8F36A;
+  --secondary-hover: #CBEB4E;
+  --card: #FFFFFF;
+  --text: #171629;
+  --muted: #77758B;
+
+  /* Supporting Borders & Surfaces */
+  --border: rgba(41, 35, 77, 0.1);
+  --border-strong: rgba(41, 35, 77, 0.22);
+  --border-light: rgba(255, 255, 255, 0.16);
+  --shadow-sm: 0 4px 16px rgba(41, 35, 77, 0.05);
+  --shadow-md: 0 12px 32px rgba(41, 35, 77, 0.08);
+  --shadow-lg: 0 22px 54px rgba(41, 35, 77, 0.14);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --fs-hero: clamp(2.4rem, 5.4vw, 4.75rem);
+  --fs-h1: clamp(2rem, 4vw, 3.5rem);
+  --fs-h2: clamp(1.65rem, 3vw, 2.5rem);
+  --fs-h3: clamp(1.2rem, 1.8vw, 1.55rem);
+  --fs-lg: clamp(1.05rem, 1.3vw, 1.2rem);
+  --fs-base: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  /* Layout & Spacing */
+  --container: 1240px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+  --section-py: clamp(3.5rem, 6.5vw, 6rem);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-base: 280ms;
+}
