@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore full film details, technical specifications, 1–10 rating interaction, and community reviews on CINEVERSE.">
+  <title>Movie Details — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="movie">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container" id="movie-hero-container"></div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <div>
+          <article class="surface-card" style="margin-bottom:2rem;">
+            <span class="eyebrow">Film Specifications</span>
+            <h2>Production &amp; Technical Dossier</h2>
+            <div class="table-wrap" style="margin-top:1rem;">
+              <table class="data-table">
+                <tbody id="movie-specs-table"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <section aria-labelledby="film-reviews-heading">
+            <div class="section-head" style="margin-bottom:1.25rem;">
+              <div>
+                <span class="eyebrow">Audience Perspectives</span>
+                <h2 id="film-reviews-heading" class="section-title">Community Reviews</h2>
+              </div>
+              <a id="movie-write-review-link" class="btn btn-accent btn-sm" href="write-review.html">Write a Review</a>
+            </div>
+            <div id="movie-reviews-list" style="display:grid; gap:1rem;"></div>
+          </section>
+        </div>
+
+        <aside style="display:grid; gap:1.5rem;">
+          <article class="surface-card">
+            <span class="eyebrow">Your Impression</span>
+            <h3>Rate This Film (1–10)</h3>
+            <p class="section-subtitle" style="margin-bottom:1rem; font-size:0.92rem;">Click any score from 1 to 10 to record your rating immediately.</p>
+            <div id="movie-quick-rating" class="rating-scale" role="group" aria-label="Select rating from 1 to 10"></div>
+            <p id="movie-rating-feedback" style="margin-top:0.85rem; font-weight:600; color:var(--primary);"></p>
+          </article>
+
+          <article class="surface-card">
+            <span class="eyebrow">Score Breakdown</span>
+            <h3>Rating Distribution</h3>
+            <div id="movie-rating-distribution" style="margin-top:1rem;"></div>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

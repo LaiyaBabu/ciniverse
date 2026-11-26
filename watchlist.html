@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your CINEVERSE movie watchlist, track watched films, and rate titles from 1 to 10.">
+  <title>Watchlist — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="watchlist">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Personal Screening Queue</span>
+        <h1>My Watchlist</h1>
+        <p>Keep track of films you plan to experience, mark titles as watched, and jump straight into writing your review.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <div>
+          <div class="genre-pills" id="watchlist-tabs" style="margin-bottom:1.5rem;">
+            <button type="button" class="genre-pill genre-pill-light active" data-status="all">All Saved (<span id="wl-count-all">0</span>)</button>
+            <button type="button" class="genre-pill genre-pill-light" data-status="to_watch">To Watch (<span id="wl-count-towatch">0</span>)</button>
+            <button type="button" class="genre-pill genre-pill-light" data-status="watched">Watched (<span id="wl-count-watched">0</span>)</button>
+          </div>
+          <div id="watchlist-items-container" style="display:grid; gap:1.25rem;" aria-live="polite"></div>
+        </div>
+
+        <aside style="display:grid; gap:1.5rem;">
+          <article class="surface-card">
+            <span class="eyebrow">Queue Summary</span>
+            <h3>Screening Stats</h3>
+            <div style="display:grid; gap:0.8rem; margin-top:1rem;">
+              <div style="display:flex; justify-content:space-between; padding-bottom:0.6rem; border-bottom:1px solid var(--border);">
+                <span style="color:var(--muted);">Total in Watchlist</span>
+                <strong id="wl-stat-total">0</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding-bottom:0.6rem; border-bottom:1px solid var(--border);">
+                <span style="color:var(--muted);">Watched</span>
+                <strong id="wl-stat-watched">0</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:var(--muted);">Estimated Runtime Left</span>
+                <strong id="wl-stat-runtime">0 min</strong>
+              </div>
+            </div>
+            <a class="btn btn-primary" href="discover.html" style="width:100%; margin-top:1.25rem;">Discover More Films</a>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

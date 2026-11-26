@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your CINEVERSE account to sync your watchlist, ratings, and film reviews.">
+  <title>Login — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Member Access</span>
+        <h1>Welcome Back</h1>
+        <p>Sign in to manage your watchlist, publish reviews, and personalize your cinema profile.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="auth-shell surface-card">
+          <form id="login-form" novalidate style="display:grid; gap:1.15rem;">
+            <div class="field-group">
+              <label for="login-identifier">Email or Username *</label>
+              <input class="input" type="text" id="login-identifier" name="identifier" autocomplete="username" placeholder="demo@cineverse.local or aarav_m" required>
+              <span class="field-error" id="err-login-id"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="login-password">Password *</label>
+              <div style="display:flex; gap:0.5rem;">
+                <input class="input" type="password" id="login-password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
+                <button type="button" id="toggle-login-pass" class="btn btn-outline btn-sm" aria-label="Show or hide password">Show</button>
+              </div>
+              <span class="field-error" id="err-login-pass"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to CINEVERSE</button>
+
+            <div style="padding:0.9rem; border-radius:var(--radius-sm); background:var(--bg); border:1px dashed var(--border-strong); display:flex; align-items:center; justify-content:space-between; gap:0.75rem; flex-wrap:wrap;">
+              <div style="font-size:var(--fs-xs); color:var(--muted);">
+                <strong>Quick Demo Account:</strong><br>
+                <code>demo@cineverse.local</code> / <code>demo1234</code>
+              </div>
+              <button type="button" id="fill-demo-login" class="btn btn-lime btn-sm">Fill Demo</button>
+            </div>
+          </form>
+
+          <p style="margin-top:1.5rem; margin-bottom:0; text-align:center; font-size:var(--fs-sm); color:var(--muted);">
+            New to CINEVERSE? <a href="register.html" style="color:var(--primary); font-weight:700; text-decoration:underline;">Create an account</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

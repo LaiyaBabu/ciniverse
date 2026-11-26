@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about CINEVERSE, our editorial mission, technology stack, privacy policy, and terms and conditions.">
+  <title>About — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Our Manifesto</span>
+        <h1>About CINEVERSE</h1>
+        <p>"Every film leaves a different impression." CINEVERSE is an original editorial movie review and discovery platform built from scratch.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-equal">
+        <article class="surface-card">
+          <span class="eyebrow">01 / Purpose</span>
+          <h2>Cinema Without Algorithmic Noise</h2>
+          <p style="color:var(--muted);">
+            Most movie portals reduce cinema to sterile star averages and cluttered widgets. CINEVERSE treats film criticism like an editorial magazine: bold typography, calm visual hierarchy, spoiler-safe reading, and discovery driven by mood and craft.
+          </p>
+          <p style="color:var(--muted); margin-bottom:0;">
+            Whether you're exploring Malayalam coastal dramas, Korean neo-noir thrillers, or cerebral sci-fi, every review highlights the human impression left after the credits roll.
+          </p>
+        </article>
+
+        <article class="surface-card">
+          <span class="eyebrow">02 / Design Identity</span>
+          <h2>Original Visual Language</h2>
+          <ul style="display:grid; gap:0.7rem; color:var(--muted);">
+            <li><strong>Palette:</strong> Lavender-tinted canvas (<code>#F7F5FF</code>), deep midnight indigo (<code>#29234D</code>), coral accent (<code>#FF6B6B</code>), and electric lime highlights (<code>#D8F36A</code>).</li>
+            <li><strong>Typography:</strong> Space Grotesk for expressive editorial headings paired with Inter for crisp long-form reading.</li>
+            <li><strong>Accessibility:</strong> Semantic HTML5 landmarks, keyboard focus rings, responsive grids, and spoiler protection.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / Engineering Blueprint</span>
+            <h2 class="section-title">Platform Architecture</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Layer</th>
+                <th scope="col">Technologies Used</th>
+                <th scope="col">Responsibilities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Presentation</strong></td>
+                <td>Semantic HTML5, CSS3 Grid &amp; Flexbox, Fluid Typography</td>
+                <td>12 responsive pages across desktop, laptop, tablet, and mobile viewports</td>
+              </tr>
+              <tr>
+                <td><strong>Interactivity</strong></td>
+                <td>Vanilla JavaScript (ES6+), Fetch API, LocalStorage Fallback</td>
+                <td>Live search, multi-filter discovery, 1–10 ratings, watchlist counter, live review preview</td>
+              </tr>
+              <tr>
+                <td><strong>Server &amp; API</strong></td>
+                <td>PHP 8.2, PDO Prepared Statements, Sessions, Password Hashing</td>
+                <td>Authentication, movie catalog queries, review publishing, helpful votes, contact intake</td>
+              </tr>
+              <tr>
+                <td><strong>Database</strong></td>
+                <td>MySQL 8 (8 normalized tables + foreign keys)</td>
+                <td>Persistent storage for users, films, reviews, helpful votes, watchlists, collections, messages</td>
+              </tr>
+              <tr>
+                <td><strong>Deployment</strong></td>
+                <td>Docker (Apache + PHP), Render &amp; Vercel configs, Git/GitHub</td>
+                <td>Reproducible cloud hosting and clean version-controlled release history</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section">
+      <div class="container split-equal">
+        <article class="surface-card">
+          <span class="eyebrow">Legal &amp; Trust</span>
+          <h2>Privacy Policy</h2>
+          <p style="color:var(--muted);">
+            CINEVERSE collects only the minimum account information needed to authenticate members (name, username, email, and securely hashed password) and store your voluntary reviews and watchlist items. Passwords are encrypted using PHP's <code>password_hash()</code> and never stored in plaintext.
+          </p>
+        </article>
+
+        <article id="terms" class="surface-card">
+          <span class="eyebrow">Community Guidelines</span>
+          <h2>Terms and Conditions</h2>
+          <p style="color:var(--muted);">
+            Members agree to write respectful, original reviews, mark major plot twists using the spoiler toggle, and avoid spam or abusive language. CINEVERSE is an academic full-stack demonstration project featuring original fictional film entries and editorial artwork.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

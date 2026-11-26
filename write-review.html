@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Write and preview a movie review with 1–10 rating, character counter, validation, and spoiler toggle on CINEVERSE.">
+  <title>Write a Review — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="write-review">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Editorial Studio</span>
+        <h1>Write a Review</h1>
+        <p>Select a film, choose a score from 1 to 10, toggle spoiler protection if needed, and preview your card live before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <form id="write-review-form" class="surface-card" novalidate>
+          <div style="display:grid; gap:1.25rem;">
+            <div class="field-group">
+              <label for="review-movie-select">Select Film *</label>
+              <select class="select" id="review-movie-select" name="movieSlug" required></select>
+              <span class="field-error" id="err-movie"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="review-author-input">Your Display Name *</label>
+              <input class="input" type="text" id="review-author-input" name="author" placeholder="e.g. Aarav Mehta" maxlength="60" required>
+              <span class="field-error" id="err-author"></span>
+            </div>
+
+            <div class="field-group">
+              <label id="rating-scale-label">Your Rating (1 to 10) *</label>
+              <div id="write-rating-scale" class="rating-scale" role="radiogroup" aria-labelledby="rating-scale-label"></div>
+              <p id="write-rating-status" style="margin:0.35rem 0 0; font-size:var(--fs-sm); font-weight:600; color:var(--primary);">No rating selected yet</p>
+              <span class="field-error" id="err-rating"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="review-title-input">Review Headline *</label>
+              <input class="input" type="text" id="review-title-input" name="title" placeholder="Summarize your impression in one sharp line" maxlength="100" required>
+              <span class="field-error" id="err-title"></span>
+            </div>
+
+            <div class="field-group">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <label for="review-body-input">Your Review * (30–1200 characters)</label>
+                <span id="review-char-count" style="font-size:var(--fs-xs); font-weight:600; color:var(--muted);">0 / 1200</span>
+              </div>
+              <textarea class="textarea" id="review-body-input" name="body" placeholder="What stayed with you — the direction, performances, sound design, or pacing?" maxlength="1200" required></textarea>
+              <span class="field-error" id="err-body"></span>
+            </div>
+
+            <div class="toggle-row">
+              <div>
+                <strong style="display:block; font-size:0.95rem;">Contains Plot Spoilers</strong>
+                <span style="font-size:var(--fs-xs); color:var(--muted);">Blurs your review body until readers click "Reveal Spoiler".</span>
+              </div>
+              <label class="switch" aria-label="Toggle spoiler warning">
+                <input type="checkbox" id="review-spoiler-toggle" name="isSpoiler">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.85rem; padding-top:0.5rem;">
+              <button type="submit" class="btn btn-accent">Publish Review</button>
+              <button type="reset" id="review-reset-btn" class="btn btn-outline">Clear Draft</button>
+            </div>
+          </div>
+        </form>
+
+        <aside style="display:grid; gap:1.25rem; position:sticky; top:96px;">
+          <div class="surface-card">
+            <span class="eyebrow">Real-Time Card</span>
+            <h3>Live Preview</h3>
+            <p class="section-subtitle" style="margin-bottom:1rem; font-size:0.88rem;">Updates instantly as you rate and write.</p>
+            <div id="review-live-preview"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

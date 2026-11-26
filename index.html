@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CINEVERSE – Interactive Movie Review and Discovery Platform. Every film leaves a different impression.">
+  <title>CINEVERSE — Interactive Movie Review and Discovery Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">Editorial Cinema Journal &amp; Discovery</span>
+          <h1 id="hero-heading" class="hero-title">
+            Movies aren't just watched.<br>
+            They're <span class="highlight">experienced.</span>
+          </h1>
+          <p class="hero-desc">
+            Discover unforgettable stories, honest opinions, and the films that stay with you.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="discover.html">Explore Movies</a>
+            <a class="btn btn-accent" href="reviews.html">Read Reviews</a>
+            <a class="btn btn-outline" href="write-review.html">Write a Review</a>
+          </div>
+          <div class="hero-metrics" aria-label="Platform highlights">
+            <div class="hero-metric">
+              <strong id="metric-films">16</strong>
+              <span>Curated Films</span>
+            </div>
+            <div class="hero-metric">
+              <strong id="metric-reviews">12+</strong>
+              <span>Honest Reviews</span>
+            </div>
+            <div class="hero-metric">
+              <strong>6</strong>
+              <span>Mood Collections</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-collage" aria-label="Featured film collage">
+          <div class="collage-sticker">9.3 / 10 Top Pick</div>
+
+          <article class="collage-card collage-card-1">
+            <a href="movie.html?slug=the-glass-meridian">
+              <img src="assets/images/posters/the-glass-meridian.svg" alt="The Glass Meridian movie poster showing orbital lines">
+              <div class="collage-overlay">
+                <div>
+                  <h3>The Glass Meridian</h3>
+                  <span>Sci-Fi &middot; 2026 &middot; English</span>
+                </div>
+                <span class="rating-pill">&#9733; 9.2</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="collage-card collage-card-2">
+            <a href="movie.html?slug=monsoon-letters">
+              <img src="assets/images/posters/monsoon-letters.svg" alt="Monsoon Letters movie poster with rain motif">
+              <div class="collage-overlay">
+                <div>
+                  <h3>Monsoon Letters</h3>
+                  <span>Romance &middot; Malayalam</span>
+                </div>
+                <span class="rating-pill">&#9733; 8.9</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="collage-card collage-card-3">
+            <a href="movie.html?slug=paper-lanterns-of-kyoto">
+              <img src="assets/images/posters/paper-lanterns-of-kyoto.svg" alt="Paper Lanterns of Kyoto movie poster">
+              <div class="collage-overlay">
+                <div>
+                  <h3>Paper Lanterns of Kyoto</h3>
+                  <span>Animation &middot; Japanese</span>
+                </div>
+                <span class="rating-pill">&#9733; 9.1</span>
+              </div>
+            </a>
+          </article>
+
+          <div class="collage-filmstrip" aria-hidden="true">
+            <small>REEL 04 / 2026</small>
+            <strong>Every film leaves a different impression.</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Editorial Ticker -->
+    <div class="film-ticker" aria-hidden="true">
+      <div class="container film-ticker-track">
+        <span class="film-ticker-item"><span class="film-ticker-dot"></span> 10 Interactive Genres</span>
+        <span class="film-ticker-item"><span class="film-ticker-dot"></span> Spoiler-Safe Reviews</span>
+        <span class="film-ticker-item"><span class="film-ticker-dot"></span> 1–10 Precision Ratings</span>
+        <span class="film-ticker-item"><span class="film-ticker-dot"></span> Personal Watchlist</span>
+        <span class="film-ticker-item"><span class="film-ticker-dot"></span> World &amp; Indian Cinema</span>
+      </div>
+    </div>
+
+    <!-- Trending Movies -->
+    <section class="section" aria-labelledby="trending-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">01 / Now Screening</span>
+            <h2 id="trending-heading" class="section-title">Trending Movies</h2>
+            <p class="section-subtitle">Currently popular films sparking conversations across CINEVERSE this week.</p>
+          </div>
+          <a class="btn btn-outline" href="discover.html">Browse All Films &rarr;</a>
+        </div>
+        <div id="trending-movies-grid" class="movie-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Featured Review -->
+    <section class="section section-tint" aria-labelledby="featured-review-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">02 / Critic Spotlight</span>
+            <h2 id="featured-review-heading" class="section-title">Featured Review</h2>
+            <p class="section-subtitle">Long-form cinema writing selected by our editorial community.</p>
+          </div>
+          <a class="btn btn-outline" href="write-review.html">Share Your Take</a>
+        </div>
+        <div id="featured-review-container"></div>
+      </div>
+    </section>
+
+    <!-- Recent Reviews -->
+    <section id="community" class="section" aria-labelledby="recent-reviews-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / Community Voices</span>
+            <h2 id="recent-reviews-heading" class="section-title">Recent Reviews</h2>
+            <p class="section-subtitle">Honest impressions, spoiler-protected thoughts, and helpful community picks.</p>
+          </div>
+          <a class="btn btn-primary" href="reviews.html">Explore All Reviews</a>
+        </div>
+        <div id="recent-reviews-grid" class="reviews-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Genre Explorer -->
+    <section class="section section-dark" aria-labelledby="genre-explorer-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / Mood &amp; Craft</span>
+            <h2 id="genre-explorer-heading" class="section-title">Genre Explorer</h2>
+            <p class="section-subtitle">Select a genre below to dynamically inspect matching films from the archive.</p>
+          </div>
+          <a class="btn btn-lime" href="discover.html">Open Full Filters</a>
+        </div>
+
+        <div id="home-genre-pills" class="genre-pills" role="tablist" aria-label="Movie genres"></div>
+        <div id="genre-explorer-grid" class="movie-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Curated Collections -->
+    <section class="section" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">05 / Curated Shelves</span>
+            <h2 id="collections-heading" class="section-title">Collections</h2>
+            <p class="section-subtitle">Handpicked thematic lists designed for every kind of movie night.</p>
+          </div>
+          <a class="btn btn-outline" href="collections.html">View All Collections &rarr;</a>
+        </div>
+        <div id="home-collections-grid" class="collections-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

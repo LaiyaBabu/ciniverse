@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read honest film reviews, spoiler-protected critiques, and top reviewer perspectives on CINEVERSE.">
+  <title>Reviews &amp; Community — CINEVERSE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="reviews">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Community Criticism</span>
+        <h1>Film Reviews</h1>
+        <p>Every film leaves a different impression. Browse reviews, vote on helpful critiques, and toggle spoilers safely.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <div>
+          <form id="reviews-filter-form" class="filter-toolbar" style="grid-template-columns: 1.5fr 1fr 1fr;" aria-label="Filter reviews">
+            <div class="field-group">
+              <label for="reviews-search">Search Reviews or Movie</label>
+              <input class="input" type="search" id="reviews-search" placeholder="Search review title, movie, reviewer...">
+            </div>
+            <div class="field-group">
+              <label for="reviews-min-rating">Score Tier</label>
+              <select class="select" id="reviews-min-rating">
+                <option value="0">All Scores</option>
+                <option value="9">9–10 Masterpiece</option>
+                <option value="7">7–10 Recommended</option>
+                <option value="1">All Including Mixed</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="reviews-sort">Sort Order</label>
+              <select class="select" id="reviews-sort">
+                <option value="newest">Newest First</option>
+                <option value="helpful">Most Helpful</option>
+                <option value="highest">Highest Score</option>
+              </select>
+            </div>
+          </form>
+
+          <div id="all-reviews-list" style="display:grid; gap:1.25rem;" aria-live="polite"></div>
+        </div>
+
+        <aside style="display:grid; gap:1.5rem;">
+          <article class="surface-card">
+            <span class="eyebrow">Have an Opinion?</span>
+            <h3>Publish Your Review</h3>
+            <p class="section-subtitle" style="margin-bottom:1.2rem;">Score a film from 1 to 10, preview your editorial card live, and mark spoilers responsibly.</p>
+            <a class="btn btn-accent" href="write-review.html" style="width:100%;">Write a Review</a>
+          </article>
+
+          <article class="surface-card">
+            <span class="eyebrow">Community Pulse</span>
+            <h3>Top Voices</h3>
+            <div id="top-reviewers-list" style="display:grid; gap:0.85rem; margin-top:1rem;"></div>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
