@@ -1,0 +1,11 @@
+DirectoryIndex index.html index.php
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+<FilesMatch "\.(sql|md|yaml)$">
+  Require all denied
+</FilesMatch>

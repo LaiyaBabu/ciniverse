@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: cineverse-web
+    env: docker
+    plan: free
+    healthCheckPath: /api/health.php
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        value: cineverse_db
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
